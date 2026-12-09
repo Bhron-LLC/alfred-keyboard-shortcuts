@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>org.bhron.alfred.keyboard-settings</string>
+	<key>createdby</key>
+	<string>Samir</string>
+	<key>description</key>
+	<string>Type shortcuts to open the Keyboard page in System Settings.</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Keyboard Settings</string>
+	<key>version</key>
+	<string>1.0.0</string>
+	<key>webaddress</key>
+	<string></string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>uid</key>
+			<string>KEYWORD</string>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>version</key>
+			<integer>1</integer>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>2</integer>
+				<key>keyword</key>
+				<string>shortcuts</string>
+				<key>withspace</key>
+				<false/>
+				<key>text</key>
+				<string>Keyboard Settings</string>
+				<key>subtext</key>
+				<string>Open System Settings → Keyboard → Keyboard Shortcuts</string>
+				<key>skipuniversalaction</key>
+				<true/>
+			</dict>
+		</dict>
+		<dict>
+			<key>uid</key>
+			<string>OPEN</string>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>version</key>
+			<integer>1</integer>
+			<key>config</key>
+			<dict>
+				<key>browser</key>
+				<string></string>
+				<key>skipqueryencode</key>
+				<true/>
+				<key>skipvarencode</key>
+				<false/>
+				<key>spaces</key>
+				<string></string>
+				<key>url</key>
+				<string>x-apple.systempreferences:com.apple.Keyboard-Settings.extension</string>
+			</dict>
+		</dict>
+	</array>
+	<key>connections</key>
+	<dict>
+		<key>KEYWORD</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>OPEN</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>uidata</key>
+	<dict>
+		<key>KEYWORD</key>
+		<dict>
+			<key>xpos</key>
+			<integer>60</integer>
+			<key>ypos</key>
+			<integer>80</integer>
+		</dict>
+		<key>OPEN</key>
+		<dict>
+			<key>xpos</key>
+			<integer>340</integer>
+			<key>ypos</key>
+			<integer>80</integer>
+		</dict>
+	</dict>
+	<key>readme</key>
+	<string>Type shortcuts in Alfred and press Return to open System Settings → Keyboard. Click Keyboard Shortcuts to manage shortcuts. Uses the same Keyboard URL included in Alfred’s built-in settings catalog.</string>
+	<key>userconfigurationconfig</key>
+	<array/>
+	<key>variablesdontexport</key>
+	<array/>
+</dict>
+</plist>
